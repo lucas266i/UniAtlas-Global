@@ -1,0 +1,43 @@
+name: UniAtlas - publicación y actualización semanal
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '20 11 * * 1'
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: uniatlas-pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Actualizar directorio y auditar enlaces
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: |
+          python3 scripts/refresh_directory.py --limit 120
+          git config user.name "UniAtlas Data Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add universities.json update-status.json dist/universities.json dist/update-status.json 2>/dev/null || { if [ -f dist/universities.json ]; then git add dist/universities.json dist/update-status.json; else git add universities.json update-status.json; fi; }
+          if ! git diff --cached --quiet; then git commit -m "Actualización semanal de UniAtlas"; git push; fi
+      - name: Preparar sitio estático
+        run: |
+          mkdir -p _site
+          if [ -f dist/index.html ]; then cp -a dist/. _site/; else cp *.html *.js *.css *.json LICENSE*.txt _site/; fi
+          touch _site/.nojekyll
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Publicar GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
