@@ -1,0 +1,41 @@
+{
+"scholarships":[
+{"name":"Erasmus Mundus Joint Masters","country":"EU","level":"Maestría","kind":"Beca / catálogo","desc":"Másteres conjuntos internacionales. Algunas candidaturas reciben becas que cubren participación y contribuyen a viajes y manutención.","url":"https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"},
+{"name":"DAAD · becas y financiación","country":"DE","level":"Varios niveles","kind":"Catálogo","desc":"Buscador de financiación para estudiantes e investigadores internacionales.","url":"https://www.daad.de/en/studying-in-germany/scholarships/"},
+{"name":"Chevening Colombia","country":"GB","level":"Maestría","kind":"Beca","desc":"Programa del Gobierno británico para colombianos. Consulta elegibilidad y próxima convocatoria.","url":"https://www.chevening.org/scholarship/colombia/"},
+{"name":"Fulbright Colombia","country":"US","level":"Posgrado e investigación","kind":"Beca / catálogo","desc":"Convocatorias para colombianos en Estados Unidos, incluidos posgrados y estancias de investigación.","url":"https://fulbright.edu.co/programas/para-colombianos/"},
+{"name":"ICETEX · becas","country":"XX","level":"Varios niveles","kind":"Catálogo","desc":"Consulta las convocatorias y oportunidades internacionales difundidas por ICETEX.","url":"https://web.icetex.gov.co/becas"},
+{"name":"Campus Bourses · Campus France","country":"FR","level":"Varios niveles","kind":"Catálogo","desc":"Ayudas para estudiantes extranjeros por nacionalidad, disciplina y nivel; incluye programas France Excellence.","url":"https://www.campusfrance.org/en/bursaries-foreign-students"},
+{"name":"EduCanada · becas internacionales","country":"CA","level":"Estudio e investigación","kind":"Catálogo","desc":"Programas para estudiantes internacionales, incluidos intercambios de corta duración de América Latina.","url":"https://www.educanada.ca/scholarships-bourses/non_can/index.aspx?lang=eng"},
+{"name":"MEXT · Study in Japan","country":"JP","level":"Varios niveles","kind":"Beca","desc":"Becas del gobierno japonés; consulta el proceso de recomendación y la embajada de tu país.","url":"https://www.studyinjapan.go.jp/en/"},
+{"name":"Australia Awards","country":"AU","level":"Pregrado y posgrado","kind":"Beca","desc":"Programa para nacionales de países participantes. Comprueba si tu nacionalidad es elegible.","url":"https://www.dfat.gov.au/people-to-people/australia-awards/australia-awards-scholarships"},
+{"name":"Fundación Carolina","country":"ES","level":"Posgrado e investigación","kind":"Catálogo","desc":"Consulta convocatorias y requisitos para estudiantes iberoamericanos.","url":"https://www.fundacioncarolina.es/"},
+{"name":"EducationUSA · financiación","country":"US","level":"Varios niveles","kind":"Orientación","desc":"Recursos del Departamento de Estado para financiar estudios en Estados Unidos.","url":"https://educationusa.state.gov/your-5-steps-us-study/finance-your-us-studies"}
+],
+"countryResources":[
+{"name":"Estados Unidos · EducationUSA","country":"US","kind":"Admisión y costes","desc":"Orientación oficial para elegir, financiar y solicitar admisión a estudios de distintos niveles.","url":"https://educationusa.state.gov/your-5-steps-us-study/research-your-options"},
+{"name":"Estados Unidos · College Scorecard","country":"US","kind":"Programas, costes y resultados","desc":"Consulta datos institucionales y campos de estudio del Departamento de Educación.","url":"https://collegescorecard.ed.gov/"},
+{"name":"Estados Unidos · DAPIP","country":"US","kind":"Acreditación","desc":"Base del Departamento de Educación de instituciones y programas postsecundarios acreditados.","url":"https://ope.ed.gov/dapip/#/home"},
+{"name":"Colombia · SNIES instituciones","country":"CO","kind":"Acreditación y sector","desc":"Registro oficial del Ministerio de Educación; verifica vigencia, sector y acreditación.","url":"https://hecaa.mineducacion.gov.co/consultaspublicas/ies"},
+{"name":"Colombia · SNIES programas","country":"CO","kind":"Programas, modalidad y matrícula","desc":"Consulta programas, registro calificado, modalidad, lugar y valores disponibles.","url":"https://hecaa.mineducacion.gov.co/consultaspublicas/programas"},
+{"name":"Colombia · Observatorio Laboral para la Educación","country":"CO","kind":"Empleabilidad","desc":"Consulta indicadores laborales de los graduados, según cobertura de la fuente.","url":"https://ole.mineducacion.gov.co/portal/"},
+{"name":"Francia · Campus France","country":"FR","kind":"Admisión y programas","desc":"Portal oficial de estudios, instituciones y procedimientos para internacionales.","url":"https://www.campusfrance.org/es"},
+{"name":"Francia · matrícula","country":"FR","kind":"Costes","desc":"Tasas de estudios y excepciones para estudiantes internacionales; verificar año y nivel.","url":"https://www.campusfrance.org/es/tasas-matricula-Francia"},
+{"name":"Canadá · EduCanada","country":"CA","kind":"Programas, admisión y costes","desc":"Portal oficial para buscar estudios, financiación y permisos.","url":"https://www.educanada.ca/"},
+{"name":"Alemania · DAAD","country":"DE","kind":"Programas y admisión","desc":"Información y catálogos de programas internacionales, admisión y financiación.","url":"https://www.daad.de/en/studying-in-germany/"},
+{"name":"Australia · Study Australia","country":"AU","kind":"Programas, admisión y costes","desc":"Portal oficial para estudiar y vivir en Australia.","url":"https://www.studyaustralia.gov.au/"},
+{"name":"Japón · Study in Japan","country":"JP","kind":"Programas, admisión y costes","desc":"Orientación oficial sobre instituciones, becas y vida estudiantil.","url":"https://www.studyinjapan.go.jp/en/"},
+{"name":"Reino Unido · Discover Uni","country":"GB","kind":"Programas y resultados","desc":"Datos oficiales de cursos, experiencia estudiantil y resultados disponibles.","url":"https://discoveruni.gov.uk/"},
+{"name":"Reino Unido · UCAS","country":"GB","kind":"Admisión y programas","desc":"Buscador de cursos y proceso de solicitud de pregrado.","url":"https://www.ucas.com/"},
+{"name":"WHED · World Higher Education Database","country":"XX","kind":"Reconocimiento","desc":"Directorio IAU de instituciones y sistemas nacionales; verificar reconocimiento y credenciales con el regulador competente.","url":"https://www.whed.net/"},
+{"name":"ENIC-NARIC","country":"EU","kind":"Reconocimiento","desc":"Red de centros nacionales de información sobre reconocimiento académico.","url":"https://www.enic-naric.net/"}
+],
+"exchange":[
+{"name":"Universidad de los Andes · convenios","country":"CO","kind":"Convenios institucionales","desc":"Oficina de internacionalización y tipos de cooperación: movilidad, intercambios y doble titulación.","url":"https://www.uniandes.edu.co/internacionalizacion/es/profesores/convenios","domain":"uniandes.edu.co"},
+{"name":"Universidad de los Andes · estudiantes salientes","country":"CO","kind":"Movilidad estudiantil","desc":"Programas de intercambio, orientación y requisitos por nivel.","url":"https://www.uniandes.edu.co/internacionalizacion/es/estudiantes-salientes","domain":"uniandes.edu.co"},
+{"name":"Pontificia Universidad Javeriana","country":"CO","kind":"Movilidad estudiantil","desc":"Destinos, requisitos y convocatorias de intercambio internacional.","url":"https://www.javeriana.edu.co/internacionalizacion/outgoing","domain":"javeriana.edu.co"},
+{"name":"Universidad Nacional de Colombia · ORI Medellín","country":"CO","kind":"Convenios institucionales","desc":"Consulta de convenios y procedimiento de movilidad saliente.","url":"https://ori.medellin.unal.edu.co/preguntas-de-movilidad.html","domain":"unal.edu.co"},
+{"name":"Erasmus+ · oportunidades individuales","country":"EU","kind":"Movilidad académica","desc":"Movilidad de estudiantes, prácticas y programas europeos según acuerdos y elegibilidad.","url":"https://erasmus-plus.ec.europa.eu/opportunities/individuals"},
+{"name":"Emerging Leaders in the Americas · EduCanada","country":"CA","kind":"Movilidad académica","desc":"Intercambio de corta duración para estudiantes de América Latina y Caribe, según convocatoria.","url":"https://www.educanada.ca/scholarships-bourses/non_can/index.aspx?lang=eng"}
+]
+}
